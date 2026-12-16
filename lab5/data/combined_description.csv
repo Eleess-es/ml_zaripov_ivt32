@@ -1,0 +1,3 @@
+﻿house,home_setting,labelled_days,n_sensors_declared,adl_labels,sensor_types
+A,4 rooms house,14,12,"Leaving, Toileting, Showering, Sleeping, Breakfast, Lunch, Dinner, Snack, Spare_Time/TV, Grooming","PIR: Shower, Basin, Cooktop; Magnetic: Maindoor, Fridge, Cabinet, Cupboard; Flush: Toilet; Pressure: Seat, Bed; Electric: Microwave, Toaster"
+B,5 rooms house,21,12,"Leaving, Toileting, Showering, Sleeping, Breakfast, Lunch, Dinner, Snack, Spare_Time/TV, Grooming","PIR: Shower, Basin, Door Kitchen, Door Bathroom, Door Bedroom; Magnetic: Maindoor, Fridge, Cupboard; Flush: Toilet; Pressure: Seat, Bed; Electric: Microwave"
