@@ -1,9 +1,0 @@
-{
-  "dataset": "Fashion-MNIST",
-  "test_loss": 0.24332372844219208,
-  "test_accuracy": 0.9128000140190125,
-  "epochs_run": 12,
-  "train_size": 55000,
-  "val_size": 5000,
-  "test_size": 10000
-}
